@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Lora", Georgia, serif;
+  --font-sans: "Lora", Georgia, serif;
+  --color-paper: #fbf8f1;
+  --color-cream: #f3ede0;
+  --color-ink: #2e2a24;
+  --color-muted: #7a7265;
+  --color-line: #e4dccb;
+  --color-sun: #e0a526;   /* amarelo das rosas do bouquet */
+  --color-honey: #a87612;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-paper text-ink font-body antialiased; }
+::selection { background: #f4dc9a; }
+
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .9s ease, transform .9s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+@keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; }
+}

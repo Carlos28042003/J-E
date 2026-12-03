@@ -1,0 +1,21 @@
+# Dependências (reinstale com: npm install)
+node_modules/
+
+# Build final
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# Ficheiros de ambiente
+.env
+.env.*
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
