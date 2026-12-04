@@ -68,6 +68,13 @@ export const content = {
   dedicationsTitle: 'Obrigada, amor',
   dedications: [
     {
+      photo: '/photos/9.jpeg',
+      paragraphs: [
+        'Obrigada por ter se deixado tocar pelo Senhor. Guardo essa foto até hoje, pois foi o início da transformação do coração de amor, de um coração endurecido para um de carne.',
+        'Obrigada meu amor ❤️',
+      ],
+    },
+    {
       photo: '/photos/3.jpeg',
       paragraphs: [
         'Te admiro e continuarei te admirando ❤️.',
@@ -91,13 +98,6 @@ export const content = {
       photo: '/photos/4.jpeg',
       paragraphs: [
         'Obrigada por tirar o melhor sorriso de mim, obrigada por me dar motivos para regozijar, obrigada por me ajudar a gerir os comebacks da vida.',
-      ],
-    },
-    {
-      photo: '/photos/9.jpeg',
-      paragraphs: [
-        'Obrigada por ter se deixado tocar pelo Senhor. Guardo essa foto até hoje, pois foi o início da transformação do coração de amor, de um coração endurecido para um de carne.',
-        'Obrigada meu amor ❤️',
       ],
     },
   ],
