@@ -33,7 +33,7 @@ export const content = {
     envelope: 'Para o meu amor', // texto no cartão do envelope
     greeting: 'Meu amor, meu marido, meu amigo,',
     paragraphs: [
-      'Hoje são 6 anos de casados, 6 anos de Bodas de Açúcar. E eu quero expressar o quanto eu sou abençoada, e o quanto eu agradeço a Deus por ter sido a tua escolha, e por Ele me ter colocado no teu caminho há 13 anos atrás.',
+      'Hoje são 6 anos de Açúcar. E eu quero expressar o quanto eu sou abençoada, e o quanto eu agradeço a Deus por ter sido a tua escolha, e por Ele me ter colocado no teu caminho há 13 anos atrás.',
       'Claro, nós não tínhamos Jesus, éramos simplesmente adolescentes a fazer coisas de adolescentes. Mas hoje, depois de 13 anos, eu digo que te escolheria novamente. Não da mesma maneira, se calhar esperaria ter recebido a Jesus para poder te escolher.',
       'A nossa história passou por várias fases, mas louvado seja Deus que, mesmo diante de várias fases, nós continuamos juntos, e juntos estamos a crescer. E hoje é gratificante, porque crescemos com o Senhor, crescemos servindo ao Senhor, crescemos edificando uma casa para o Senhor.',
       'Eu sou muito abençoada por ter amor como meu marido, eu sou muito abençoada por ter amor como meu companheiro, como meu melhor amigo.',
@@ -106,6 +106,8 @@ export const content = {
   vows: {
     title: 'Os meus votos',
     photo: '/photos/votos.jpeg',
+    audio: '/audio/renovacao-votos.mp4',
+    audioLabel: 'Ouvir a renovação de votos',
     paragraphs: [
       'No nosso noivado, infelizmente pela nossa ignorância, amor se ajoelhou ao me pedir em casamento. Sei que nos arrependemos por isso, quando aprendemos.',
       'Mas hoje decido novamente entregar a autoridade a ti, meu amor, para ser aquele que encabeça a nossa casa e a nossa família.',
